@@ -1,1 +1,6 @@
-# seed-coder.github.io
+# Seed-Coder: Let the Code Model Curate Data for Itself
+
+This website is adapted from <a href="https://nerfies.github.io/">Nerfies</a>.
+
+# Website License
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.

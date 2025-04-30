@@ -139,7 +139,7 @@
                                 </div>
                                 <div>
                                     <h4 style="font-weight: 600; margin-bottom: 0.2rem; font-size: 1.1rem;">Open-Source Release</h4>
-                                    <p style="margin: 0; line-height: 1.4;">Released in full, including base, instruct, and reasoning variants — empowering both research and practical applications at scale.</p>
+                                    <p style="margin: 0; line-height: 1.4;">Openly released in full (base, instruct, and reasoning models), enabling broad adoption for both academic exploration and practical deployment.</p>
                                 </div>
                             </div>
                         </div>
@@ -188,8 +188,8 @@
                     <h3 class="title is-4">Pre-training</h3>
                     <div
                         style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #047857; padding: 1.2rem; margin-bottom: 1.5rem;">
-                        <p style="font-weight: 600; margin-bottom: 0.8rem;">SWE-Gen breaks traditional dependencies on
-                            human-written issues through a novel synthetic data pipeline:</p>
+                        <p style="font-weight: 600; margin-bottom: 0.8rem;">Our data pipeline reduces complexity and 
+                            enhances scalability for LLM pretraining through a modular and LLM-powered design:</p>
 
                         <div style="display: flex; flex-direction: column; gap: 0.8rem;">
 
@@ -199,9 +199,9 @@
                                     1
                                 </div>
                                 <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Automated Test Generation:</strong>
-                                        Creates reproduction tests that validate patch correctness in cases where humans
-                                        don't provide one</p>
+                                    <p style="margin: 0; line-height: 1.4;"><strong>Disentangled Processing Modules:</strong>
+                                        Each stage of the pipeline (deduplication, filtering, and formatting) 
+                                        is independently executable, supporting efficient incremental updates and minimizing redundant computation.</p>
                                 </div>
                             </div>
 
@@ -211,9 +211,9 @@
                                     2
                                 </div>
                                 <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Issue Generation:</strong> Converts
-                                        code changes into natural language problem statements using execution assisted
-                                        back-translation for agent training</p>
+                                    <p style="margin: 0; line-height: 1.4;"><strong>LLM-Based Quality Filtering:</strong> 
+                                        Advanced large-language-model-powered filters are applied on deduplicated data 
+                                        to generalize across diverse code styles and ensure high-quality inputs for pretraining.</p>
                                 </div>
                             </div>
 
@@ -223,9 +223,9 @@
                                     3
                                 </div>
                                 <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Executable Environments:</strong>
-                                        Released over 8.1K unique tasks across 13 repositories with pre-built docker
-                                        images </p>
+                                    <p style="margin: 0; line-height: 1.4;"><strong>Category-Aware Pretraining Design:</strong>
+                                        Our two-phase recipe first trains on file-level and web data, 
+                                        then expands to repo-level and commit data to support long-context understanding and better alignment. </p>
                                 </div>
                             </div>
                         </div>
@@ -262,12 +262,49 @@
                     </div>
 
                     <h3 class="title is-4">Post-training</h3>
-                    <p>
-                        We use the R2E-Gym dataset to train our R2E-Gym-32B agent, a 32B parameter model
-                        based on the Qwen model trained on high-quality trajectories collected on the R2E-Gym dataset.
-                        Our model achieves SOTA - 34.4% Pass@1 performance on the SWE-Bench Verified benchmark.
+                    <div
+                        style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #047857; padding: 1.2rem; margin-bottom: 1.5rem;">
+                        <p style="font-weight: 600; margin-bottom: 0.8rem;">We improve our base model 
+                            through a two-stage post-training pipeline focused on real-world robustness and reasoning capabilities::</p>
 
-                    </p>
+                        <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+
+                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
+                                <div
+                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
+                                    1
+                                </div>
+                                <div>
+                                    <p style="margin: 0; line-height: 1.4;"><strong>Instruct Tuning (SFT + DPO):</strong>
+                                        Fine-tuned on diverse, high-quality instruction data with style augmentation, 
+                                        sandbox self-correction, and Direct Preference Optimization to enhance code generation and reasoning.</p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
+                                <div
+                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
+                                    2
+                                </div>
+                                <div>
+                                    <p style="margin: 0; line-height: 1.4;"><strong>Reasoning Enhancement (RL):</strong> 
+                                        Applied longCoT reinforcement learning with curriculum filtering 
+                                        and progressive rollout scheduling to unlock deeper reasoning ability on complex coding tasks.</p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
+                                <div
+                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
+                                    3
+                                </div>
+                                <div>
+                                    <p style="margin: 0; line-height: 1.4;"><strong>SOTA Performance:</strong>
+                                        Demonstrated strong performance on complex software engineering tasks (e.g., SWE-bench Verified and Multi-SWE-bench mini) and competitive programming benchmarks (e.g., IOI-level problems), outperforming all open-weight code models of similar scale.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <br />
 
                     <div class="columns is-centered">
@@ -304,11 +341,13 @@
         <div class="container">
             <div class="columns is-centered">
                 <div class="column is-8">
-                    <h2 class="title is-3">Case Study</h2>
+                    <h2 class="title is-3">Case Study: Beyond Rule-Based Filtering</h2>
                     <div
                         style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #047857; padding: 1.2rem; margin-bottom: 1.5rem;">
-                        <p style="font-weight: 600; margin-bottom: 0.8rem;">SWE-Gen breaks traditional dependencies on
-                            human-written issues through a novel synthetic data pipeline:</p>
+                        <p style="font-weight: 600; margin-bottom: 0.8rem;">Our LLM-based quality filter offers 
+                            robust generalization that surpasses the limitations of traditional rule-based methods. 
+                            It captures nuanced patterns and semantic intent, 
+                            allowing it to distinguish between genuinely useful and low-value examples, even when rule-based systems fail.</p>
 
                         <div style="display: flex; flex-direction: column; gap: 0.8rem;">
 
@@ -318,9 +357,10 @@
                                     1
                                 </div>
                                 <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Automated Test Generation:</strong>
-                                        Creates reproduction tests that validate patch correctness in cases where humans
-                                        don't provide one</p>
+                                    <p style="margin: 0; line-height: 1.4;"><strong>LLM Recognizes High-Quality, Rule-Based Misses:</strong>
+                                        Many semantically meaningful but syntactically unconventional examples—such 
+                                        as those with visual or stylistic patterns—are often discarded by rigid rule-based filters. 
+                                        The LLM filter correctly identifies their value and retains them for training.</p>
                                 </div>
                             </div>
 
@@ -330,21 +370,9 @@
                                     2
                                 </div>
                                 <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Issue Generation:</strong> Converts
-                                        code changes into natural language problem statements using execution assisted
-                                        back-translation for agent training</p>
-                                </div>
-                            </div>
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    3
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Executable Environments:</strong>
-                                        Released over 8.1K unique tasks across 13 repositories with pre-built docker
-                                        images </p>
+                                    <p style="margin: 0; line-height: 1.4;"><strong>LLM Filters Low-Quality, Rule-Based False Positives:</strong> Converts
+                                        Some rule-compliant examples may appear structurally valid yet offer little semantic depth or diversity. 
+                                        The LLM filter discards these low-quality cases, resulting in a more effective and instructive dataset.</p>
                                 </div>
                             </div>
                         </div>
@@ -386,57 +414,23 @@
 
                     <div
                         style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #0284c7; padding: 1.2rem; margin-bottom: 1.5rem; max-width: 1200px; margin-left: auto; margin-right: auto;">
-                        <p style="font-weight: 600; margin-bottom: 0.8rem;">R2E-Gym establishes a new state-of-the-art
-                            for open-weights SWE agents with 51% success rate—a significant improvement over previous
-                            approaches:</p>
-
-                        <div class="columns">
-                            <div class="column is-6">
-                                <div
-                                    style="background-color: white; border-radius: 8px; padding: 1.5rem; height: 100%; border: 1px solid #e2e8f0;">
-                                    <h4
-                                        style="font-weight: 600; color: #0284c7; margin-bottom: 1rem; font-size: 1.1rem;">
-                                        Key Innovation:
-                                        Synthetic Data Pipeline</h4>
-                                    <ul style="margin-left: 1.2rem;">
-                                        <li style="margin-bottom: 0.7rem; font-size: 1rem;">Created 8.1K executable
-                                            training environments
-                                        </li>
-                                        <li style="margin-bottom: 0.7rem; font-size: 1rem;">Eliminated dependency on
-                                            human-written issues
-                                        </li>
-                                        <li style="margin-bottom: 0.7rem; font-size: 1rem;">Enabled 34.4% Pass@1—a 14%
-                                            improvement over
-                                            previous models</li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="column is-6">
-                                <div
-                                    style="background-color: white; border-radius: 8px; padding: 1.5rem; height: 100%; border: 1px solid #e2e8f0;">
-                                    <h4
-                                        style="font-weight: 600; color: #0284c7; margin-bottom: 1rem; font-size: 1.1rem;">
-                                        Key Innovation:
-                                        Hybrid Verification</h4>
-                                    <ul style="margin-left: 1.2rem;">
-                                        <li style="margin-bottom: 0.7rem; font-size: 1rem;">Combined execution-based and
-                                            execution-free
-                                            verifiers</li>
-                                        <li style="margin-bottom: 0.7rem; font-size: 1rem;">Required only 26 rollouts
-                                            vs. 500+ in other
-                                            methods</li>
-                                        <li style="margin-bottom: 0.7rem; font-size: 1rem;">Showed competitive
-                                            performance with some
-                                            proprietary models</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
+                        <p style="margin-bottom: 0.8rem;">In this work, we introduce <b>Seed-Coder-8B</b>, 
+                            an advanced yet lightweight model that achieves state-of-the-art performance across multiple coding tasks. 
+                            We demonstrate that, with publicly available datasets and minimal human intervention, 
+                            LLMs can effectively curate training data by themselves to significantly enhance their intelligence 
+                            and reasoning abilities.</p>
+                        <br>
+                        <p style="margin-bottom: 0.8rem;">Seed-Coder-8B represents our initial step toward contributing to the open-source community. 
+                            As the model primarily focuses on coding tasks and excludes general web data during training, 
+                            its ability to follow complex instructions and handle broader tasks remains limited. 
+                            We view this release as the foundation of a growing model family, 
+                            with future iterations spanning a range of sizes and capabilities.</p>
                     </div>
 
                     <p style="text-align: center; font-weight: 500; font-size: 1.1rem; color: #0284c7;">
-                        Our open-source tools and datasets are available to enable further research and innovation in
-                        this area.
+                        <a href="https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Instruct" target="_blank" style="color: #0284c7; text-decoration: none;">
+                            ✨Seed-Coder is in your hands! 🚀 Build, create, and innovate with freedom.
+                        </a>
                     </p>
                 </div>
             </div>
@@ -447,12 +441,7 @@
         <div class="container">
             <div class="has-text-centered">
                 <p>
-                    <strong style="color: white;">R2E-Gym:</strong> Procedural Environment Generation and Hybrid
-                    Verifiers for Scaling
-                    Open-Weights SWE Agents
-                </p>
-                <p style="font-size: 0.9rem; margin-top: 0.5rem; opacity: 0.8;">
-                    Last updated: April 2025
+                    <strong style="color: white;">SeedCoder:</strong>  Let the Code Model Curate Data for Itself
                 </p>
             </div>
         </div>

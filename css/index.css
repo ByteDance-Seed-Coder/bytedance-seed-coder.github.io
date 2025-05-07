@@ -1,7 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
-  --primary-color: #2563eb;
+/*   --primary-color: #2563eb; */
+  --primary-color: #a468fe;
   --secondary-color: #1e293b;
   --accent-color: #0ea5e9;
   --light-bg: #f8fafc;

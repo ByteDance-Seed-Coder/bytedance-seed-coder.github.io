@@ -419,9 +419,9 @@
                     <div class="content">
                         <p>
                             We showcase the performance of our Seed-Coder-8B-Instruct and Seed-Coder-8B-Reasoning.
+                            More evaluation results can be found in our <a href="https://github.com/ByteDance-Seed/Seed-Coder/blob/master/Seed-Coder.pdf" target="_blank">technical report</a>.
                         </p>
                     </div>
-                    
                     <h3 class="title is-4">💬 Seed-Coder-8B-Instruct</h3>
                     <div class="content">
                         <p>
@@ -447,75 +447,37 @@
                     </div>
 
                     <h3 class="title is-4">🧠 Seed-Coder-8B-Reasoning</h3>
-                    <div
-                        style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #047857; padding: 1.2rem; margin-bottom: 1.5rem;">
-                        <p style="font-weight: 600; margin-bottom: 0.8rem;">We improve our base model 
-                            through a two-stage post-training pipeline focused on real-world robustness and reasoning capabilities::</p>
-
-                        <div style="display: flex; flex-direction: column; gap: 0.8rem;">
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    1
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Instruct Tuning (SFT + DPO):</strong>
-                                        Fine-tuned on diverse, high-quality instruction data with style augmentation, 
-                                        sandbox self-correction, and Direct Preference Optimization to enhance code generation and reasoning.</p>
-                                </div>
-                            </div>
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    2
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Reasoning Enhancement (RL):</strong> 
-                                        Applied longCoT reinforcement learning with curriculum filtering 
-                                        and progressive rollout scheduling to unlock deeper reasoning ability on complex coding tasks.</p>
-                                </div>
-                            </div>
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    3
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>SOTA Performance:</strong>
-                                        Demonstrated strong performance on complex software engineering tasks (e.g., SWE-bench Verified and Multi-SWE-bench mini) and competitive programming benchmarks (e.g., IOI-level problems), outperforming all open-weight code models of similar scale.</p>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="content">
+                        <p>
+                            Seed-Coder-8B-Reasoning achieves notable gains on reasoning benchmarks, demonstrating that even a small model can deliver impressive performance on complex tasks.
+                            It surpasses QwQ-32B and DeepSeek-R1 on IOI 2024, 
+                            and delivers competitive performance on Codeforces, 
+                            with a score on par with o1-mini. 
+                            These results highlight the model's effectiveness on medium and hard problems, where many similarly sized models tend to struggle.
+                            Although a performance gap remains on the most challenging subtasks, the model's consistency and ability to handle long-context inputs suggest strong headroom for further advancement.
+                        </p>
                     </div>
-                    <br />
-
                     <div class="columns is-centered">
                         <div class="column is-12">
                             <div class="columns is-centered">
-                                <img src="./assets/seedcoder/4.jpg"
-                                        alt="Pipeline of synthetic data curation for our instruct model training"
-                                        style="object-fit: contain; height: 360px;" />
+                                <div class="column is-8"
+                                    style="display: flex; flex-direction: column; justify-content: center;">
+                                    <img src="./assets/seedcoder/reasoning-ioi.jpg"
+                                        alt="Performance of reasoning models" style="object-fit: contain; height: 280px;" />
+                                    <p class="figure-caption" style="margin-top: 1rem;">
+                                        Performance on IOI'2024.
+                                    </p>
+                                </div>
+                                <div class="column is-5"
+                                    style="display: flex; flex-direction: column; justify-content: center;">
+                                    <img src="./assets/seedcoder/reasoning-codeforces.jpg"
+                                        alt="Performance of reasoning models"
+                                        style="object-fit: contain; height: 280px;" />
+                                    <p class="figure-caption" style="margin-top: 1rem;">
+                                        Performance on Codeforces.
+                                    </p>
+                                </div>
                             </div>
-                            <p class="figure-caption">
-                                Pipeline of synthetic data curation for our instruct model training.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="columns is-centered">
-                        <div class="column is-12" style="margin-top: -30px !important;">
-                            <div class="columns is-centered">
-                                <img src="./assets/seedcoder/4.1.png"
-                                        alt="RL Training Trajectory"
-                                        style="object-fit: contain; height: 240px;" />
-                            </div>
-                            <p class="figure-caption">
-                                RL training trajectories: smoothed average response token length (left), smoothed average
-                                rewards (middle), LiveCodeBench pass@1 performance (right). The area to the left of the dashed
-                                line corresponds to a 16K window, and the area to the right corresponds to a 32K window.
-                            </p>
                         </div>
                     </div>
                 </div>

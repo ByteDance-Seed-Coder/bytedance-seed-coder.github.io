@@ -101,7 +101,7 @@
                             Seed-Coder sets a new standard for open code models through three core contributions:
                         </p>
                     </div>
-                    <div class="highlight-box"
+                    <!-- <div class="highlight-box"
                         style="background: linear-gradient(to right, #f8fafc, #f1f5f9); border-radius: 12px; border-left: 6px solid var(--primary-color); box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
                         <div style="display: flex; flex-direction: column; gap: 1.2rem;">
                             <div class="innovation-item" style="display: flex; align-items: flex-start; gap: 0.8rem;">
@@ -139,6 +139,42 @@
                                 </div>
                             </div>
                         </div>
+                    </div> -->
+                    <div
+                        style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #7C3AED; padding: 1.2rem; margin-bottom: 1.5rem;">
+                            <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+                        
+                                <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
+                                    <div
+                                        style="background-color: #7C3AED; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
+                                        1
+                                    </div>
+                                    <div>
+                                        <p style="margin: 0; line-height: 1.4;"><strong>Model-centric:</strong>
+                                            Instead of relying on hand-crafted rules or manual heuristics, We minimize human involvement in constructing pretraining data, predominantly leveraging LLMs instead of hand-crafted rules for code data filtering.</p>
+                                    </div>
+                                </div>
+                        
+                                <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
+                                    <div
+                                        style="background-color: #7C3AED; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
+                                        2
+                                    </div>
+                                    <div>
+                                    <p style="margin: 0; line-height: 1.4;"><strong>Transparent:</strong> We provide detailed design of our model-centric data pipeline, and how we curate GitHub data, commits data, and code-related web data.</p>
+                                    </div>
+                                </div>
+
+                                <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
+                                    <div
+                                        style="background-color: #7C3AED; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
+                                        3
+                                    </div>
+                                    <div>
+                                        <p style="margin: 0; line-height: 1.4;"><strong>Powerful:</strong> Seed-Coder-8B achieves state-of-the-art performance across a wide spectrum of tasks including code generation, completion, editing, reasoning, and software engineering tasks.</p>
+                                    </div>
+                                </div>                                
+                        </div>
                     </div>
                     <div class="content">
                         <p>
@@ -164,216 +200,38 @@
         </div>
     </section>
 
-    <!-- <section class="section fade-in">
-        <div class="container">
-            <div class="columns is-centered">
-                <div class="column is-8">
-                    <h2 class="title is-3">Introduction</h2>
-                    <div class="content">
-                        <p>
-                            Code data in large language model (LLM) pretraining is recognized crucial not only for code-related tasks but also for enhancing general intelligence of LLMs. 
-                            Current open-source LLMs often heavily rely on human effort to produce their code pretraining data, 
-                            such as employing hand-crafted filtering rules tailored to individual programming languages, 
-                            or using human-annotated data to train quality filters. 
-                            However, these approaches are inherently limited in scalability, prone to subjective biases, and costly to extend and maintain across diverse programming languages. 
-                            To address these challenges, we introduce Seed-Coder, a series of open-source LLMs comprising base, instruct and reasoning models of 8B size, minimizing human involvement in data construction. 
-                            Our code pretraining data is produced by a model-centric data pipeline, which predominantly leverages LLMs for scoring and filtering code data. 
-                            The instruct model is further trained via supervised fine-tuning and preference optimization, and the reasoning model leverages Long-Chain-of-Thought (LongCoT) reinforcement learning to improve multi-step code reasoning. 
-                            Seed-Coder achieves state-of-the-art results among open-source models of similar size and even surpasses some much larger models, 
-                            demonstrating superior performance in code generation, code completion, code editing, code reasoning, and software engineering tasks.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-
-    <!-- <section class="section fade-in">
-        <div class="container">
-            <div class="columns is-centered">
-                <div class="column is-8">
-                    <h2 class="title is-3">Data Recipe</h2>
-                    <h3 class="title is-4">Pre-training</h3>
-                    <div
-                        style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid var(--primary-color); padding: 1.2rem; margin-bottom: 1.5rem;">
-                        <p style="font-weight: 600; margin-bottom: 0.8rem;">Our data pipeline reduces complexity and 
-                            enhances scalability for LLM pretraining through a modular and LLM-powered design:</p>
-
-                        <div style="display: flex; flex-direction: column; gap: 0.8rem;">
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: var(--primary-color); color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    1
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Disentangled Processing Modules:</strong>
-                                        Each stage of the pipeline (deduplication, filtering, and formatting) 
-                                        is independently executable, supporting efficient incremental updates and minimizing redundant computation.</p>
-                                </div>
-                            </div>
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: var(--primary-color); color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    2
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>LLM-Based Quality Filtering:</strong> 
-                                        Advanced large-language-model-powered filters are applied on deduplicated data 
-                                        to generalize across diverse code styles and ensure high-quality inputs for pretraining.</p>
-                                </div>
-                            </div>
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: var(--primary-color); color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    3
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Category-Aware Pretraining Design:</strong>
-                                        Our two-phase recipe first trains on file-level and web data, 
-                                        then expands to repo-level and commit data to support long-context understanding and better alignment. </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="columns is-centered">
-                        <div class="column is-12">
-                            <div class="columns is-centered">
-                                <img src="./assets/seedcoder/2.jpg"
-                                        alt="Processing pipeline for pretraining data"
-                                        style="object-fit: contain; height: 280px;" />
-                            </div>
-                            <p class="figure-caption">
-                                Processing pipeline for pretraining data.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="columns is-centered">
-                        <div class="column is-12" style="margin-top: -30px !important;">
-                            <div class="columns is-centered">
-                                <img src="./assets/seedcoder/2.1.png"
-                                        alt="On-the-fly performance over benchmarks during pretraining"
-                                        style="object-fit: contain; height: 210px;" />
-                            </div>
-                            <p class="figure-caption">
-                                On-the-fly performance over benchmarks during pretraining, from data with rule-based filters only (orange) and LLM-based filters involved (purple).
-                            </p>
-                        </div>
-                    </div>
-
-                    <h3 class="title is-4">Post-training</h3>
-                    <div
-                        style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #047857; padding: 1.2rem; margin-bottom: 1.5rem;">
-                        <p style="font-weight: 600; margin-bottom: 0.8rem;">We improve our base model 
-                            through a two-stage post-training pipeline focused on real-world robustness and reasoning capabilities::</p>
-
-                        <div style="display: flex; flex-direction: column; gap: 0.8rem;">
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    1
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Instruct Tuning (SFT + DPO):</strong>
-                                        Fine-tuned on diverse, high-quality instruction data with style augmentation, 
-                                        sandbox self-correction, and Direct Preference Optimization to enhance code generation and reasoning.</p>
-                                </div>
-                            </div>
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    2
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>Reasoning Enhancement (RL):</strong> 
-                                        Applied longCoT reinforcement learning with curriculum filtering 
-                                        and progressive rollout scheduling to unlock deeper reasoning ability on complex coding tasks.</p>
-                                </div>
-                            </div>
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    3
-                                </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>SOTA Performance:</strong>
-                                        Demonstrated strong performance on complex software engineering tasks (e.g., SWE-bench Verified and Multi-SWE-bench mini) and competitive programming benchmarks (e.g., IOI-level problems), outperforming all open-weight code models of similar scale.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <br />
-
-                    <div class="columns is-centered">
-                        <div class="column is-12">
-                            <div class="columns is-centered">
-                                <img src="./assets/seedcoder/4.jpg"
-                                        alt="Pipeline of synthetic data curation for our instruct model training"
-                                        style="object-fit: contain; height: 360px;" />
-                            </div>
-                            <p class="figure-caption">
-                                Pipeline of synthetic data curation for our instruct model training.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="columns is-centered">
-                        <div class="column is-12" style="margin-top: -30px !important;">
-                            <div class="columns is-centered">
-                                <img src="./assets/seedcoder/4.1.png"
-                                        alt="RL Training Trajectory"
-                                        style="object-fit: contain; height: 240px;" />
-                            </div>
-                            <p class="figure-caption">
-                                RL training trajectories: smoothed average response token length (left), smoothed average
-                                rewards (middle), LiveCodeBench pass@1 performance (right). The area to the left of the dashed
-                                line corresponds to a 16K window, and the area to the right corresponds to a 32K window.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-
     <section class="section fade-in">
         <div class="container">
             <div class="columns is-centered">
                 <div class="column is-8">
                     <h2 class="title is-3">Model-Centric vs. Rule-Based: Why LLM Filtering Wins</h2>
                     <div
-                        style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #047857; padding: 1.2rem; margin-bottom: 1.5rem;">
-                        <p style="font-weight: 600; margin-bottom: 0.8rem;">Our LLM-based quality filter offers 
-                            robust generalization that surpasses the limitations of traditional rule-based methods. 
-                            It captures nuanced patterns and semantic intent, 
-                            allowing it to distinguish between genuinely useful and low-value examples, even when rule-based systems fail.</p>
-
-                        <div style="display: flex; flex-direction: column; gap: 0.8rem;">
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    1
+                        style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #7C3AED; padding: 1.2rem; margin-bottom: 1.5rem;">
+                            <p style="font-weight: 600; margin-bottom: 0.8rem;">Our LLM-based quality filter offers 
+                                robust generalization that surpasses the limitations of traditional rule-based methods. 
+                                It captures nuanced patterns and semantic intent, 
+                                allowing it to distinguish between genuinely useful and low-value examples, even when rule-based systems fail.</p>
+                    
+                            <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+                        
+                                <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
+                                    <div
+                                        style="background-color: #7C3AED; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
+                                        1
+                                    </div>
+                                    <div>
+                                        <p style="margin: 0; line-height: 1.4;"><strong>LLM Recognizes High-Quality, Rule-Based Misses (Left):</strong>
+                                            Many semantically meaningful but syntactically unconventional examples—such 
+                                            as those with visual or stylistic patterns—are often discarded by rigid rule-based filters. 
+                                            LLM correctly identifies their value and retains them for training.</p>
+                                    </div>
                                 </div>
-                                <div>
-                                    <p style="margin: 0; line-height: 1.4;"><strong>LLM Recognizes High-Quality, Rule-Based Misses (Left):</strong>
-                                        Many semantically meaningful but syntactically unconventional examples—such 
-                                        as those with visual or stylistic patterns—are often discarded by rigid rule-based filters. 
-                                        LLM correctly identifies their value and retains them for training.</p>
-                                </div>
-                            </div>
-
-                            <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
-                                <div
-                                    style="background-color: #047857; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
-                                    2
-                                </div>
+                        
+                                <div style="display: flex; align-items: flex-start; gap: 0.8rem;">
+                                    <div
+                                        style="background-color: #7C3AED; color: white; padding: 0.4rem; border-radius: 50%; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;">
+                                        2
+                                    </div>
                                 <div>
                                     <p style="margin: 0; line-height: 1.4;"><strong>LLM Filters Low-Quality, Rule-Based False Positives (Right):</strong> Converts
                                         Some rule-compliant examples may appear structurally valid yet offer little semantic depth or diversity. 

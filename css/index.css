@@ -166,8 +166,8 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Images and Figures */
 .column img {
-  border-radius: var(--border-radius);
-  box-shadow: var(--box-shadow);
+/*   border-radius: var(--border-radius); */
+/*   box-shadow: var(--box-shadow); */
   transition: var(--transition);
   max-width: 100%;
   height: auto;

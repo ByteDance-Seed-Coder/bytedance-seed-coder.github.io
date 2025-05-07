@@ -35,9 +35,6 @@
                         <span class="dnerf">Seed-Coder</span>
                         <span style="color: black;">: Let the Code Model <br> Curate Data for Itself</span>
                     </h3>
-                    <!-- <h2 class="publication-subtitle">
-                        Let the Code Model Curate Data for Itself
-                    </h2> -->
 
                     <div class="publication-authors" style="margin-bottom: 0.5rem;">
                         <span class="author-block">
@@ -137,12 +134,17 @@
             </div>
 
             <div class="columns is-centered">
-                <div class="column is-10">
+                <div class="column is-8">
+                    <h2 class="title is-3">Introduction</h2>
+                    <div class="content">
+                        <p>
+                            We are thrilled to introduce Seed-Coder, a powerful, transparent, and efficient family of open-source code models at the 8B scale, 
+                            including base, instruct, and reasoning variants. 
+                            Seed-Coder sets a new standard for open code models through three core contributions:
+                        </p>
+                    </div>
                     <div class="highlight-box"
                         style="background: linear-gradient(to right, #f8fafc, #f1f5f9); border-radius: 12px; border-left: 6px solid var(--primary-color); box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
-                        <h3 class="title is-4 has-text-centered"
-                            style="margin-bottom: 1.5rem; color: var(--primary-color);">🚀 Key Contributions </h3>
-
                         <div style="display: flex; flex-direction: column; gap: 1.2rem;">
                             <div class="innovation-item" style="display: flex; align-items: flex-start; gap: 0.8rem;">
                                 <div
@@ -150,9 +152,11 @@
                                     🔮
                                 </div>
                                 <div>
-                                    <h4 style="font-weight: 600; margin-bottom: 0.2rem; font-size: 1.1rem;">LLM-Powered Data Engine</h4>
-                                    <p style="margin: 0; line-height: 1.4;">A fully LLM-driven pipeline that curates high-quality code datasets 
-                                        with automatic filtering and augmentation — ensuring cleaner and more relevant training data.
+                                    <h4 style="font-weight: 600; margin-bottom: 0.2rem; font-size: 1.1rem;">Model-Centric</h4>
+                                    <p style="margin: 0; line-height: 1.4;">Instead of relying on hand-crafted rules or manual heuristics, 
+                                        Seed-Coder adopts a model-driven data pipeline that leverages LLMs for scoring, 
+                                        filtering, and curating massive code corpora—minimizing human effort and maximizing scalability 
+                                        across programming languages.
                                     </p>
                                 </div>
                             </div>
@@ -163,8 +167,8 @@
                                     🔍
                                 </div>
                                 <div>
-                                    <h4 style="font-weight: 600; margin-bottom: 0.2rem; font-size: 1.1rem;">State-of-the-Art Coding Performance</h4>
-                                    <p style="margin: 0; line-height: 1.4;">Achieves top-tier results across multiple code understanding and generation benchmarks — currently the strongest open-weight Code LLM available.</p>
+                                    <h4 style="font-weight: 600; margin-bottom: 0.2rem; font-size: 1.1rem;">Process Transparency</h4>
+                                    <p style="margin: 0; line-height: 1.4;">We disclose detailed descriptions of our data processing pipeline—including how we handle code files, GitHub commits, and code-related web sources—offering valuable insights into large-scale code data curation.</p>
                                 </div>
                             </div>
 
@@ -174,10 +178,29 @@
                                     🏆
                                 </div>
                                 <div>
-                                    <h4 style="font-weight: 600; margin-bottom: 0.2rem; font-size: 1.1rem;">Open-Source Release</h4>
-                                    <p style="margin: 0; line-height: 1.4;">Openly released in full (base, instruct, and reasoning models), enabling broad adoption for both academic exploration and practical deployment.</p>
+                                    <h4 style="font-weight: 600; margin-bottom: 0.2rem; font-size: 1.1rem;">Superior Performance</h4>
+                                    <p style="margin: 0; line-height: 1.4;">Seed-Coder achieves state-of-the-art results among 8B-class open-source models, with strong performance across benchmarks in code generation, editing, reasoning, and real-world software engineering tasks such as SWE-bench.</p>
                                 </div>
                             </div>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <p>
+                            The diagram below illustrates our model-centric data pipeline, 
+                            where LLMs play a central role in filtering and curating diverse sources 
+                            like GitHub code, commits, and web data with minimal reliance on hand-crafted rules.
+                        </p>
+                    </div>
+                    <div class="columns is-centered">
+                        <div class="column is-12">
+                            <div class="columns is-centered">
+                                <img src="./assets/seedcoder/2.jpg"
+                                        alt="Processing pipeline for pretraining data"
+                                        style="object-fit: contain; height: 280px;" />
+                            </div>
+                            <p class="figure-caption">
+                                Processing pipeline for pretraining data.
+                            </p>
                         </div>
                     </div>
                 </div>

@@ -154,23 +154,16 @@
                     <h2 class="title is-3">Introduction</h2>
                     <div class="content">
                         <p>
-                            Code data in large language model (LLM) pretraining is known to play a vital role in not only coding, 
-                            but also general performance of LLMs. 
-                            Existing open-source LLMs often heavily rely on human effort to produce code pretraining data, 
-                            such as using hand-crafted filtering rules tailored to each programming language, 
-                            or human-annotated data to train quality filters. 
-                            These human-centric approaches are particularly attractive for code data, 
-                            since many AI researchers are skilled programmers themselves and feel confident in evaluating code quality. 
-                            However, such human-intensive methods are inherently limited in scalability, prone to subjective biases, 
-                            and costly to extend and maintain across diverse programming languages.
-                            To address these challenges, we introduce Seed-Coder, 
-                            a series of open-source models designed to minimize human involvement in constructing code pretraining data. 
-                            Seed-Coder consists of base, instruct and reasoning models of 8B size, 
-                            pretrained on a high-quality code corpus produced by a model-centric data pipeline, 
-                            which predominantly leverages LLMs for scoring and filtering code data. 
-                            Seed-Coder achieves state-of-the-art results among open-source models of similar size and even surpasses 
-                            some much larger models, demonstrating superior performance in code generation, code completion, code editing, 
-                            code reasoning, and software engineering tasks.
+                            Code data in large language model (LLM) pretraining is recognized crucial not only for code-related tasks but also for enhancing general intelligence of LLMs. 
+                            Current open-source LLMs often heavily rely on human effort to produce their code pretraining data, 
+                            such as employing hand-crafted filtering rules tailored to individual programming languages, 
+                            or using human-annotated data to train quality filters. 
+                            However, these approaches are inherently limited in scalability, prone to subjective biases, and costly to extend and maintain across diverse programming languages. 
+                            To address these challenges, we introduce Seed-Coder, a series of open-source LLMs comprising base, instruct and reasoning models of 8B size, minimizing human involvement in data construction. 
+                            Our code pretraining data is produced by a model-centric data pipeline, which predominantly leverages LLMs for scoring and filtering code data. 
+                            The instruct model is further trained via supervised fine-tuning and preference optimization, and the reasoning model leverages Long-Chain-of-Thought (LongCoT) reinforcement learning to improve multi-step code reasoning. 
+                            Seed-Coder achieves state-of-the-art results among open-source models of similar size and even surpasses some much larger models, 
+                            demonstrating superior performance in code generation, code completion, code editing, code reasoning, and software engineering tasks.
                         </p>
                     </div>
                 </div>
@@ -325,8 +318,9 @@
                                         style="object-fit: contain; height: 240px;" />
                             </div>
                             <p class="figure-caption">
-                                <b>Figure 5:</b> RL Training Trajectory: Smoothed Average Response Token Length(left), Smoothed
-                                Average Rewards(middle), LiveCodeBench (2410 – 2502)(right).
+                                <b>Figure 5:</b> RL training trajectories: smoothed average response token length (left), smoothed average
+                                rewards (middle), LiveCodeBench pass@1 performance (right). The area to the left of the dashed
+                                line corresponds to a 16K window, and the area to the right corresponds to a 32K window.
                             </p>
                         </div>
                     </div>
@@ -381,19 +375,19 @@
                             <div class="columns is-centered">
                                 <div class="column is-6"
                                     style="display: flex; flex-direction: column; justify-content: center;">
-                                    <img src="./assets/seedcoder/text-letters_map_2.png"
-                                        alt="One python script"
-                                        style="object-fit: contain; height: 280px;" />
+                                    <img src="./assets/seedcoder/text-letters_map_3.png"
+                                        alt="Subset Dataset Distribution" style="object-fit: contain; height: 280px;" />
                                     <p class="figure-caption" style="margin-top: 1rem;">
-                                        <b>Figure 6:</b> One python script with clear intension, complete pipeline but minor logical errors.
+                                        <b>Figure 6:</b> ASCII Art of Pikachu.
                                     </p>
                                 </div>
                                 <div class="column is-6"
                                     style="display: flex; flex-direction: column; justify-content: center;">
-                                    <img src="./assets/seedcoder/text-letters_map_3.png"
-                                        alt="Subset Dataset Distribution" style="object-fit: contain; height: 280px;" />
+                                    <img src="./assets/seedcoder/text-letters_map_2.png"
+                                        alt="One python script"
+                                        style="object-fit: contain; height: 280px;" />
                                     <p class="figure-caption" style="margin-top: 1rem;">
-                                        <b>Figure 7:</b> ASCII Art of Pikachu.
+                                        <b>Figure 7:</b> One python script.
                                     </p>
                                 </div>
                             </div>

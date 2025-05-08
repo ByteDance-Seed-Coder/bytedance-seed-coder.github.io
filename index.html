@@ -205,15 +205,14 @@ rely on human effort to produce their code pretraining data, such as using hand-
 
                     <div class="content" style="margin-bottom: 2rem">
                         <p>
-                            We present two real-world examples illustrating cases where the LLM-based filter <strong>differs</strong> 
-                            from traditional rule-based filters.
+                            We present two real-world examples illustrating cases where LLM-based filter <strong>differs</strong> traditional rule-based filters.
                         </p>
                         <p>
                             <strong>Left:</strong> this Python snippet is incorrectly dropped by rule-based filters due to a high numeric-character ratio.
                             In contrast, LLM filter identifies that the code serves a meaningful purpose: showing a Pikachu image on a LED display.
                         </p>
                             <strong>Right:</strong> this visually well-structured Python script passes rule-based filters. 
-                            However, the LLM-based filter identifies logical errors
+                            However, the LLM-based filter identifies logical error (<code>if temp < 0 and temp > 1</code>)
                             and an inconsistent docstring (it claims to return a string but actually returns <code>None</code>), accurately rejecting this low-quality code.
                         </p>
                     </div>

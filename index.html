@@ -137,7 +137,8 @@
                                 </div>                                
                         </div>
                     </div>
-                    <div class="content">
+    
+                    <div class="content style="margin-bottom: 2rem">
                         <p>
                             The diagram below illustrates our model-centric code data pipeline, 
                             where LLMs play a central role in filtering and curating diverse data sources — including GitHub code, GitHub commits, and code-related web data — with minimal reliance on hand-crafted rules.
@@ -165,6 +166,15 @@
             <div class="columns is-centered">
                 <div class="column is-8">
                     <h2 class="title is-3">LLM Filters vs. Rule-based Filters</h2>
+                    
+                    <div class="content">
+                        <p>
+                            Current open-source code LLMs often heavily
+rely on human effort to produce their code pretraining data, such as using hand-crafted rules as code quality filters.
+                            Instead, our model-centric data pipeline leverages LLMs for scoring and filtering code data.
+                        </p>
+                    </div>
+                    
                     <div
                         style="background-color: #f8fafc; border-radius: 12px; border-left: 6px solid #7C3AED; padding: 1.2rem; margin-bottom: 1.5rem;">    
                             <div style="display: flex; flex-direction: column; gap: 0.8rem;">
@@ -187,7 +197,7 @@
                                     </div>
                                 <div>
                                     <p style="margin: 0; line-height: 1.4;"><strong>LLM filters</strong> can effectively capture nuanced standards of code quality
-                                that are difficult to quantify explicitly.</p>
+                                that are difficult to quantify explicitly, and provide scalable, self-contained, consistent judgement of code quality.</p>
                                 </div>
                             </div>
                         </div>

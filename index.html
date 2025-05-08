@@ -138,7 +138,7 @@
                         </div>
                     </div>
     
-                    <div class="content style="margin-bottom: 2rem">
+                    <div class="content" style="margin-bottom: 2rem">
                         <p>
                             The diagram below illustrates our model-centric code data pipeline, 
                             where LLMs play a central role in filtering and curating diverse data sources — including GitHub code, GitHub commits, and code-related web data — with minimal reliance on hand-crafted rules.
@@ -203,6 +203,19 @@ rely on human effort to produce their code pretraining data, such as using hand-
                         </div>
                     </div>
 
+                    <div class="content" style="margin-bottom: 2rem">
+                        <p>
+                            We present two real-world examples illustrating cases where the LLM-based filter <strong>differs</strong> 
+                            from traditional rule-based filters.
+                        </p>
+                        <p>
+                            On the left, the code sample is incorrectly flagged by rule-based filters due to a high numeric-character ratio.
+                            In contrast, LLM filter identifies that the code serves a meaningful purpose: showing a Pikachu image on a LED display.
+                        </p>
+                            On the right, the code sample 
+                        </p>
+                    </div>
+
                     <div class="columns is-centered">
                         <div class="column is-12">
                             <div class="columns is-centered">
@@ -212,7 +225,7 @@ rely on human effort to produce their code pretraining data, such as using hand-
                                         alt="sample code1" style="object-fit: contain; height: 280px;" />
                                     <p class="figure-caption" style="margin-top: 1rem;">
                                         Python snippet for LED display controlling.<br>
-                                        Code quality judged by LLM: ✅ vs. Rules: ❌
+                                        LLM: ✅ vs. Rules: ❌
                                     </p>
                                 </div>
                                 <div class="column is-6"

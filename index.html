@@ -209,10 +209,12 @@ rely on human effort to produce their code pretraining data, such as using hand-
                             from traditional rule-based filters.
                         </p>
                         <p>
-                            On the left, the code sample is incorrectly flagged by rule-based filters due to a high numeric-character ratio.
+                            <strong>Left:</strong> this Python snippet is incorrectly dropped by rule-based filters due to a high numeric-character ratio.
                             In contrast, LLM filter identifies that the code serves a meaningful purpose: showing a Pikachu image on a LED display.
                         </p>
-                            On the right, the code sample 
+                            <strong>Right:</strong> this visually well-structured Python script passes rule-based filters. 
+                            However, the LLM-based filter identifies logical errors
+                            and an inconsistent docstring (it claims to return a string but always returns <code>None</code>), accurately rejecting this low-quality code.
                         </p>
                     </div>
 
